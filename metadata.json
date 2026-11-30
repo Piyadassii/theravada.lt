@@ -1,0 +1,6 @@
+{
+  "name": "Theravada.lt — Suttos lietuviškai",
+  "description": "Pāḷi kanono vertimai į lietuvių kalbą ir straipsniai apie Theravados budizmą.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
