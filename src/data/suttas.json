@@ -1780,7 +1780,7 @@
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Taurinančios tiesos"
+            "Tauriosios tiesos"
           ],
           "collection": "SN"
         },
@@ -1792,7 +1792,7 @@
           "source": "SuttaCentral",
           "topics": [
             "Samsara",
-            "Taurinančios tiesos"
+            "Tauriosios tiesos"
           ],
           "collection": "SN"
         },
@@ -1803,7 +1803,7 @@
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Taurinančios tiesos"
+            "Tauriosios tiesos"
           ],
           "collection": "SN"
         },
@@ -1814,7 +1814,7 @@
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Taurinančios tiesos",
+            "Tauriosios tiesos",
             "Teisingas požiūris"
           ],
           "collection": "SN"
@@ -6034,7 +6034,7 @@
           "source": "SuttaCentral",
           "topics": [
             "Pažiūros (diṭṭhi)",
-            "Taurinančios tiesos"
+            "Tauriosios tiesos"
           ]
         },
         {
@@ -6650,7 +6650,7 @@
           "source": "SuttaCentral",
           "topics": [
             "Samsara",
-            "Taurinančios tiesos"
+            "Tauriosios tiesos"
           ]
         }
       ]
@@ -6722,6 +6722,26 @@
           ]
         },
         {
+          "code": "SN 12.12",
+          "title": "Su Molijaphaguna (Moḷiyaphaggunasuttaṃ, SN 12.12)",
+          "url": "https://suttacentral.net/sn12.12/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Sąlygotoji kilmė (paṭiccasamuppāda)"
+          ]
+        },
+        {
+          "code": "SN 12.20",
+          "title": "Sąlyga (Paccayasuttaṃ, SN 12.20)",
+          "url": "https://suttacentral.net/sn12.20/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Sąlygotoji kilmė (paṭiccasamuppāda)"
+          ]
+        },
+        {
           "code": "SN 12.23",
           "title": "Pamatinė priežastis (Upanisasuttaṃ, SN 12.23)",
           "url": "https://suttacentral.net/sn12.23/lt/piyadassi",
@@ -6750,22 +6770,12 @@
           "topics": [
             "Sąlygotoji kilmė (paṭiccasamuppāda)"
           ]
-        },
-        {
-          "code": "SN 12.20",
-          "title": "Sąlyga (Paccayasuttaṃ, SN 12.20)",
-          "url": "https://suttacentral.net/sn12.20/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Sąlygotoji kilmė (paṭiccasamuppāda)"
-          ]
         }
       ]
     },
     {
-      "id": "tema-taurinančios-tiesos",
-      "title": "Taurinančios tiesos",
+      "id": "tema-tauriosios-tiesos",
+      "title": "Tauriosios tiesos",
       "items": [
         {
           "code": "MN 63",
@@ -6775,7 +6785,7 @@
           "source": "SuttaCentral",
           "topics": [
             "Pažiūros (diṭṭhi)",
-            "Taurinančios tiesos"
+            "Tauriosios tiesos"
           ]
         },
         {
@@ -6785,7 +6795,7 @@
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Taurinančios tiesos"
+            "Tauriosios tiesos"
           ]
         },
         {
@@ -6796,7 +6806,7 @@
           "source": "SuttaCentral",
           "topics": [
             "Samsara",
-            "Taurinančios tiesos"
+            "Tauriosios tiesos"
           ]
         },
         {
@@ -6806,7 +6816,7 @@
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Taurinančios tiesos"
+            "Tauriosios tiesos"
           ]
         },
         {
@@ -6816,7 +6826,7 @@
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Taurinančios tiesos",
+            "Tauriosios tiesos",
             "Teisingas požiūris"
           ]
         }
@@ -6863,7 +6873,7 @@
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Taurinančios tiesos",
+            "Tauriosios tiesos",
             "Teisingas požiūris"
           ]
         }
@@ -7366,7 +7376,7 @@
       "source": "SuttaCentral",
       "topics": [
         "Pažiūros (diṭṭhi)",
-        "Taurinančios tiesos"
+        "Tauriosios tiesos"
       ],
       "collection": "MN"
     },
@@ -8716,7 +8726,7 @@
       "date": null,
       "source": "SuttaCentral",
       "topics": [
-        "Taurinančios tiesos"
+        "Tauriosios tiesos"
       ],
       "collection": "SN"
     },
@@ -8728,7 +8738,7 @@
       "source": "SuttaCentral",
       "topics": [
         "Samsara",
-        "Taurinančios tiesos"
+        "Tauriosios tiesos"
       ],
       "collection": "SN"
     },
@@ -8739,7 +8749,7 @@
       "date": null,
       "source": "SuttaCentral",
       "topics": [
-        "Taurinančios tiesos"
+        "Tauriosios tiesos"
       ],
       "collection": "SN"
     },
@@ -8750,7 +8760,7 @@
       "date": null,
       "source": "SuttaCentral",
       "topics": [
-        "Taurinančios tiesos",
+        "Tauriosios tiesos",
         "Teisingas požiūris"
       ],
       "collection": "SN"
