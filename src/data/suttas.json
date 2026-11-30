@@ -189,16 +189,6 @@
       "date": "2025-01-14",
       "source": "SuttaCentral",
       "topics": []
-    },
-    {
-      "code": "Iti 85",
-      "title": "Stebintis atgrasumą (Asubhānupassīsuttaṃ, Iti 85)",
-      "url": "https://suttacentral.net/iti85/lt/piyadassi",
-      "date": "2025-01-14",
-      "source": "SuttaCentral",
-      "topics": [
-        "Meditacija"
-      ]
     }
   ],
   "collections": [
@@ -492,7 +482,7 @@
           "code": "MN 138",
           "title": "Santrauka ir detali analizė (Uddesavibhaṅgasuttaṃ, MN 138)",
           "url": "https://suttacentral.net/mn138/lt/piyadassi",
-          "date": "2025-02-24",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Praktika"
@@ -549,7 +539,7 @@
           "code": "SN 4.1",
           "title": "Askezė (Tapokammasuttaṃ, SN 4.1)",
           "url": "https://suttacentral.net/sn4.1/lt/piyadassi",
-          "date": "2026-11-29",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Mara (Māra)"
@@ -560,7 +550,7 @@
           "code": "SN 4.2",
           "title": "Dramblių karaliaus forma (Hatthirājavaṇṇasuttaṃ, SN 4.2)",
           "url": "https://suttacentral.net/sn4.2/lt/piyadassi",
-          "date": "2026-11-29",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Mara (Māra)"
@@ -621,6 +611,16 @@
             "Sąlygotoji kilmė (paṭiccasamuppāda)"
           ],
           "collection": "SN"
+        },
+        {
+          "code": "SN 12.12",
+          "title": "Su Molijaphaguna (Moḷiyaphaggunasuttaṃ, SN 12.12)",
+          "url": "https://suttacentral.net/sn12.12/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Sąlygotoji kilmė (paṭiccasamuppāda)"
+          ]
         },
         {
           "code": "SN 12.15",
@@ -1903,7 +1903,7 @@
           "code": "AN 3.130",
           "title": "Antroji sutta su Anuruddha (Uppādāsuttaṃ, AN 3.130)",
           "url": "https://suttacentral.net/an3.130/lt/piyadassi",
-          "date": "2026-11-05",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Nesavastingumas (anattā)"
@@ -2150,7 +2150,7 @@
           "code": "AN 5.78",
           "title": "Antroji sutta apie augimą (Dutiyavaḍḍhisuttaṃ, AN 5.78)",
           "url": "https://suttacentral.net/an5.78/lt/piyadassi",
-          "date": "2026-11-05",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [],
           "collection": "AN"
@@ -2159,7 +2159,7 @@
           "code": "AN 5.148",
           "title": "Gero žmogaus dovanos (Sappurisadānasuttaṃ, AN 5.148)",
           "url": "https://suttacentral.net/an5.148/lt/piyadassi",
-          "date": "2026-11-13",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Dosnumas"
@@ -3514,7 +3514,7 @@
               "code": "Iti 85",
               "title": "Stebintis atgrasumą (Asubhānupassīsuttaṃ, Iti 85)",
               "url": "https://suttacentral.net/iti85/lt/piyadassi",
-              "date": "2025-01-14",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [
                 "Meditacija"
@@ -3525,7 +3525,7 @@
               "code": "Iti 86",
               "title": "Praktikuojantis Dhammą darnoje su Dhamma (Dhammānudhammapaṭipannasuttaṃ, Iti 86)",
               "url": "https://suttacentral.net/iti86/lt/piyadassi",
-              "date": "2025-01-14",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [],
               "collection": "Iti"
@@ -3534,7 +3534,7 @@
               "code": "Iti 87",
               "title": "Aptemdina (Andhakaraṇasuttaṃ, Iti 87)",
               "url": "https://suttacentral.net/iti87/lt/piyadassi",
-              "date": "2025-01-14",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [],
               "collection": "Iti"
@@ -3543,7 +3543,7 @@
               "code": "Iti 88",
               "title": "Vidinės dėmės (Antarāmalasuttaṃ, Iti 88)",
               "url": "https://suttacentral.net/iti88/lt/piyadassi",
-              "date": "2025-01-14",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [
                 "Godumas (lobha)",
@@ -3571,7 +3571,7 @@
               "code": "Iti 90",
               "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, Iti 90)",
               "url": "https://suttacentral.net/iti90/lt/piyadassi",
-              "date": "2025-02-24",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [
                 "Bendruomenė (Saṅgha)",
@@ -3584,7 +3584,7 @@
               "code": "Iti 91",
               "title": "Gyvenimo būdas (Jīvikasuttaṃ, Iti 91)",
               "url": "https://suttacentral.net/iti91/lt/piyadassi",
-              "date": "2025-02-24",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [],
               "collection": "Iti"
@@ -3593,7 +3593,7 @@
               "code": "Iti 92",
               "title": "Viršutinių apdarų kraštas (Saṅghāṭikaṇṇasuttaṃ, Iti 92)",
               "url": "https://suttacentral.net/iti92/lt/piyadassi",
-              "date": "2025-02-24",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [],
               "collection": "Iti"
@@ -3602,7 +3602,7 @@
               "code": "Iti 93",
               "title": "Ugnis (Aggisuttaṃ, Iti 93)",
               "url": "https://suttacentral.net/iti93/lt/piyadassi",
-              "date": "2025-02-24",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [
                 "Teršalai (kilesā)"
@@ -3613,7 +3613,7 @@
               "code": "Iti 94",
               "title": "Tyrinėjimas (Upaparikkhasuttaṃ, Iti 94)",
               "url": "https://suttacentral.net/iti94/lt/piyadassi",
-              "date": "2025-02-24",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [
                 "Praktika"
@@ -3624,7 +3624,7 @@
               "code": "Iti 95",
               "title": "Juslinių malonumų pasauliai (Kāmūpapattisuttaṃ, Iti 95)",
               "url": "https://suttacentral.net/iti95/lt/piyadassi",
-              "date": "2025-02-24",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [],
               "collection": "Iti"
@@ -3633,7 +3633,7 @@
               "code": "Iti 96",
               "title": "Juslinių malonumų jungas (Kāmayogasuttaṃ, Iti 96)",
               "url": "https://suttacentral.net/iti96/lt/piyadassi",
-              "date": "2025-02-24",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [],
               "collection": "Iti"
@@ -3642,7 +3642,7 @@
               "code": "Iti 97",
               "title": "Kilni dorovė (Kalyāṇasīlasuttaṃ, Iti 97)",
               "url": "https://suttacentral.net/iti97/lt/piyadassi",
-              "date": "2025-02-24",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [
                 "Dorovė"
@@ -3653,7 +3653,7 @@
               "code": "Iti 98",
               "title": "Dovanos (Dānasuttaṃ, Iti 98)",
               "url": "https://suttacentral.net/iti98/lt/piyadassi",
-              "date": "2025-02-24",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [
                 "Dosnumas"
@@ -3664,7 +3664,7 @@
               "code": "Iti 99",
               "title": "Trys žinojimai (Tevijjasuttaṃ, Iti 99)",
               "url": "https://suttacentral.net/iti99/lt/piyadassi",
-              "date": "2025-02-24",
+              "date": null,
               "source": "SuttaCentral",
               "topics": [],
               "collection": "Iti"
@@ -3945,7 +3945,7 @@
           "code": "Iti 90",
           "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, Iti 90)",
           "url": "https://suttacentral.net/iti90/lt/piyadassi",
-          "date": "2025-02-24",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Bendruomenė (Saṅgha)",
@@ -3995,7 +3995,7 @@
           "code": "Iti 90",
           "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, Iti 90)",
           "url": "https://suttacentral.net/iti90/lt/piyadassi",
-          "date": "2025-02-24",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Bendruomenė (Saṅgha)",
@@ -4148,7 +4148,7 @@
           "code": "Iti 97",
           "title": "Kilni dorovė (Kalyāṇasīlasuttaṃ, Iti 97)",
           "url": "https://suttacentral.net/iti97/lt/piyadassi",
-          "date": "2025-02-24",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Dorovė"
@@ -4204,7 +4204,7 @@
           "code": "Iti 98",
           "title": "Dovanos (Dānasuttaṃ, Iti 98)",
           "url": "https://suttacentral.net/iti98/lt/piyadassi",
-          "date": "2025-02-24",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Dosnumas"
@@ -4214,7 +4214,7 @@
           "code": "AN 5.148",
           "title": "Gero žmogaus dovanos (Sappurisadānasuttaṃ, AN 5.148)",
           "url": "https://suttacentral.net/an5.148/lt/piyadassi",
-          "date": "2026-11-13",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Dosnumas"
@@ -4477,7 +4477,7 @@
           "code": "Iti 88",
           "title": "Vidinės dėmės (Antarāmalasuttaṃ, Iti 88)",
           "url": "https://suttacentral.net/iti88/lt/piyadassi",
-          "date": "2025-01-14",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Godumas (lobha)",
@@ -5003,7 +5003,7 @@
           "code": "SN 4.1",
           "title": "Askezė (Tapokammasuttaṃ, SN 4.1)",
           "url": "https://suttacentral.net/sn4.1/lt/piyadassi",
-          "date": "2026-11-29",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Mara (Māra)"
@@ -5013,7 +5013,7 @@
           "code": "SN 4.2",
           "title": "Dramblių karaliaus forma (Hatthirājavaṇṇasuttaṃ, SN 4.2)",
           "url": "https://suttacentral.net/sn4.2/lt/piyadassi",
-          "date": "2026-11-29",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Mara (Māra)"
@@ -5422,7 +5422,7 @@
           "code": "Iti 85",
           "title": "Stebintis atgrasumą (Asubhānupassīsuttaṃ, Iti 85)",
           "url": "https://suttacentral.net/iti85/lt/piyadassi",
-          "date": "2025-01-14",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Meditacija"
@@ -5487,7 +5487,7 @@
           "code": "Iti 90",
           "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, Iti 90)",
           "url": "https://suttacentral.net/iti90/lt/piyadassi",
-          "date": "2025-02-24",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Bendruomenė (Saṅgha)",
@@ -5570,7 +5570,7 @@
           "code": "Iti 88",
           "title": "Vidinės dėmės (Antarāmalasuttaṃ, Iti 88)",
           "url": "https://suttacentral.net/iti88/lt/piyadassi",
-          "date": "2025-01-14",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Godumas (lobha)",
@@ -5857,7 +5857,7 @@
           "code": "AN 3.130",
           "title": "Antroji sutta su Anuruddha (Uppādāsuttaṃ, AN 3.130)",
           "url": "https://suttacentral.net/an3.130/lt/piyadassi",
-          "date": "2026-11-05",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Nesavastingumas (anattā)"
@@ -5986,7 +5986,7 @@
           "code": "Iti 88",
           "title": "Vidinės dėmės (Antarāmalasuttaṃ, Iti 88)",
           "url": "https://suttacentral.net/iti88/lt/piyadassi",
-          "date": "2025-01-14",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Godumas (lobha)",
@@ -6320,7 +6320,7 @@
           "code": "Iti 94",
           "title": "Tyrinėjimas (Upaparikkhasuttaṃ, Iti 94)",
           "url": "https://suttacentral.net/iti94/lt/piyadassi",
-          "date": "2025-02-24",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Praktika"
@@ -6330,7 +6330,7 @@
           "code": "MN 138",
           "title": "Santrauka ir detali analizė (Uddesavibhaṅgasuttaṃ, MN 138)",
           "url": "https://suttacentral.net/mn138/lt/piyadassi",
-          "date": "2025-02-24",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Praktika"
@@ -7091,7 +7091,7 @@
           "code": "Iti 88",
           "title": "Vidinės dėmės (Antarāmalasuttaṃ, Iti 88)",
           "url": "https://suttacentral.net/iti88/lt/piyadassi",
-          "date": "2025-01-14",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Godumas (lobha)",
@@ -7117,7 +7117,7 @@
           "code": "Iti 93",
           "title": "Ugnis (Aggisuttaṃ, Iti 93)",
           "url": "https://suttacentral.net/iti93/lt/piyadassi",
-          "date": "2025-02-24",
+          "date": null,
           "source": "SuttaCentral",
           "topics": [
             "Teršalai (kilesā)"
@@ -7436,7 +7436,7 @@
       "code": "MN 138",
       "title": "Santrauka ir detali analizė (Uddesavibhaṅgasuttaṃ, MN 138)",
       "url": "https://suttacentral.net/mn138/lt/piyadassi",
-      "date": "2025-02-24",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [
         "Praktika"
@@ -7485,7 +7485,7 @@
       "code": "SN 4.1",
       "title": "Askezė (Tapokammasuttaṃ, SN 4.1)",
       "url": "https://suttacentral.net/sn4.1/lt/piyadassi",
-      "date": "2026-11-29",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [
         "Mara (Māra)"
@@ -7496,7 +7496,7 @@
       "code": "SN 4.2",
       "title": "Dramblių karaliaus forma (Hatthirājavaṇṇasuttaṃ, SN 4.2)",
       "url": "https://suttacentral.net/sn4.2/lt/piyadassi",
-      "date": "2026-11-29",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [
         "Mara (Māra)"
@@ -8831,7 +8831,7 @@
       "code": "AN 3.130",
       "title": "Antroji sutta su Anuruddha (Uppādāsuttaṃ, AN 3.130)",
       "url": "https://suttacentral.net/an3.130/lt/piyadassi",
-      "date": "2026-11-05",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [
         "Nesavastingumas (anattā)"
@@ -9078,7 +9078,7 @@
       "code": "AN 5.78",
       "title": "Antroji sutta apie augimą (Dutiyavaḍḍhisuttaṃ, AN 5.78)",
       "url": "https://suttacentral.net/an5.78/lt/piyadassi",
-      "date": "2026-11-05",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [],
       "collection": "AN"
@@ -9087,7 +9087,7 @@
       "code": "AN 5.148",
       "title": "Gero žmogaus dovanos (Sappurisadānasuttaṃ, AN 5.148)",
       "url": "https://suttacentral.net/an5.148/lt/piyadassi",
-      "date": "2026-11-13",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [
         "Dosnumas"
@@ -10407,7 +10407,7 @@
       "code": "Iti 85",
       "title": "Stebintis atgrasumą (Asubhānupassīsuttaṃ, Iti 85)",
       "url": "https://suttacentral.net/iti85/lt/piyadassi",
-      "date": "2025-01-14",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [
         "Meditacija"
@@ -10418,7 +10418,7 @@
       "code": "Iti 86",
       "title": "Praktikuojantis Dhammą darnoje su Dhamma (Dhammānudhammapaṭipannasuttaṃ, Iti 86)",
       "url": "https://suttacentral.net/iti86/lt/piyadassi",
-      "date": "2025-01-14",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [],
       "collection": "Iti"
@@ -10427,7 +10427,7 @@
       "code": "Iti 87",
       "title": "Aptemdina (Andhakaraṇasuttaṃ, Iti 87)",
       "url": "https://suttacentral.net/iti87/lt/piyadassi",
-      "date": "2025-01-14",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [],
       "collection": "Iti"
@@ -10436,7 +10436,7 @@
       "code": "Iti 88",
       "title": "Vidinės dėmės (Antarāmalasuttaṃ, Iti 88)",
       "url": "https://suttacentral.net/iti88/lt/piyadassi",
-      "date": "2025-01-14",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [
         "Godumas (lobha)",
@@ -10464,7 +10464,7 @@
       "code": "Iti 90",
       "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, Iti 90)",
       "url": "https://suttacentral.net/iti90/lt/piyadassi",
-      "date": "2025-02-24",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [
         "Bendruomenė (Saṅgha)",
@@ -10477,7 +10477,7 @@
       "code": "Iti 91",
       "title": "Gyvenimo būdas (Jīvikasuttaṃ, Iti 91)",
       "url": "https://suttacentral.net/iti91/lt/piyadassi",
-      "date": "2025-02-24",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [],
       "collection": "Iti"
@@ -10486,7 +10486,7 @@
       "code": "Iti 92",
       "title": "Viršutinių apdarų kraštas (Saṅghāṭikaṇṇasuttaṃ, Iti 92)",
       "url": "https://suttacentral.net/iti92/lt/piyadassi",
-      "date": "2025-02-24",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [],
       "collection": "Iti"
@@ -10495,7 +10495,7 @@
       "code": "Iti 93",
       "title": "Ugnis (Aggisuttaṃ, Iti 93)",
       "url": "https://suttacentral.net/iti93/lt/piyadassi",
-      "date": "2025-02-24",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [
         "Teršalai (kilesā)"
@@ -10506,7 +10506,7 @@
       "code": "Iti 94",
       "title": "Tyrinėjimas (Upaparikkhasuttaṃ, Iti 94)",
       "url": "https://suttacentral.net/iti94/lt/piyadassi",
-      "date": "2025-02-24",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [
         "Praktika"
@@ -10517,7 +10517,7 @@
       "code": "Iti 95",
       "title": "Juslinių malonumų pasauliai (Kāmūpapattisuttaṃ, Iti 95)",
       "url": "https://suttacentral.net/iti95/lt/piyadassi",
-      "date": "2025-02-24",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [],
       "collection": "Iti"
@@ -10526,7 +10526,7 @@
       "code": "Iti 96",
       "title": "Juslinių malonumų jungas (Kāmayogasuttaṃ, Iti 96)",
       "url": "https://suttacentral.net/iti96/lt/piyadassi",
-      "date": "2025-02-24",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [],
       "collection": "Iti"
@@ -10535,7 +10535,7 @@
       "code": "Iti 97",
       "title": "Kilni dorovė (Kalyāṇasīlasuttaṃ, Iti 97)",
       "url": "https://suttacentral.net/iti97/lt/piyadassi",
-      "date": "2025-02-24",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [
         "Dorovė"
@@ -10546,7 +10546,7 @@
       "code": "Iti 98",
       "title": "Dovanos (Dānasuttaṃ, Iti 98)",
       "url": "https://suttacentral.net/iti98/lt/piyadassi",
-      "date": "2025-02-24",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [
         "Dosnumas"
@@ -10557,7 +10557,7 @@
       "code": "Iti 99",
       "title": "Trys žinojimai (Tevijjasuttaṃ, Iti 99)",
       "url": "https://suttacentral.net/iti99/lt/piyadassi",
-      "date": "2025-02-24",
+      "date": null,
       "source": "SuttaCentral",
       "topics": [],
       "collection": "Iti"
