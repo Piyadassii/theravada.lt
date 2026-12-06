@@ -1,6 +1,121 @@
 {
-  "totalCount": 322,
+  "totalCount": 330,
   "latest": [
+    {
+      "code": "SN 35.136",
+      "title": "Mėgavimasis materialiomis formomis (Paṭhamarūpārāmasuttaṃ, SN 35.136)",
+      "url": "https://suttacentral.net/sn35.136/lt/piyadassi",
+      "date": "2026-12-06",
+      "source": "SuttaCentral",
+      "topics": [
+        "Ištrukimas (nissaraṇa)",
+        "Kartumas (ādīnava)",
+        "Saldybė (assāda)",
+        "Penki sandai (khandhā)"
+      ],
+      "collection": "SN"
+    },
+    {
+      "code": "SN 22.32",
+      "title": "Trapu (Pabhaṅgusuttaṃ, SN 22.32)",
+      "url": "https://suttacentral.net/sn22.32/lt/piyadassi",
+      "date": "2026-12-06",
+      "source": "SuttaCentral",
+      "topics": [
+        "Penki sandai (khandhā)"
+      ],
+      "collection": "SN"
+    },
+    {
+      "code": "SN 22.33",
+      "title": "Ne jūsų (Natumhākasuttaṃ, SN 22.33)",
+      "url": "https://suttacentral.net/sn22.33/lt/piyadassi",
+      "date": "2026-12-06",
+      "source": "SuttaCentral",
+      "topics": [
+        "Nesavastingumas (anattā)"
+      ],
+      "collection": "SN"
+    },
+    {
+      "code": "SN 35.85",
+      "title": "Pasaulis yra tusčias (Suññatalokasuttaṃ, SN 35.85)",
+      "url": "https://suttacentral.net/sn35.85/lt/piyadassi",
+      "date": "2026-12-06",
+      "source": "SuttaCentral",
+      "topics": [
+        "Nesavastingumas (anattā)",
+        "Tuštuma"
+      ],
+      "collection": "SN"
+    },
+    {
+      "code": "AN 3.104",
+      "title": "Pirmoji sutta apie saldybę (Paṭhamaassādasuttaṃ, AN 3.104)",
+      "url": "https://suttacentral.net/an3.104/lt/piyadassi",
+      "date": "2026-12-06",
+      "source": "SuttaCentral",
+      "topics": [
+        "Ištrukimas (nissaraṇa)",
+        "Kartumas (ādīnava)",
+        "Saldybė (assāda)",
+        "Pasaulis"
+      ],
+      "collection": "AN"
+    },
+    {
+      "code": "AN 4.34",
+      "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, AN 4.34)",
+      "url": "https://suttacentral.net/an4.34/lt/piyadassi",
+      "date": "2026-12-06",
+      "source": "SuttaCentral",
+      "topics": [
+        "Tikėjimas",
+        "Bendruomenė (Saṅgha)",
+        "Buda",
+        "Mokymas (Dhamma)"
+      ],
+      "collection": "AN"
+    },
+    {
+      "code": "AN 4.162",
+      "title": "Detalus paaiškinimas (Vitthārasuttaṃ, AN 4.162)",
+      "url": "https://suttacentral.net/an4.162/lt/piyadassi",
+      "date": "2026-12-06",
+      "source": "SuttaCentral",
+      "topics": [
+        "Praktika"
+      ],
+      "collection": "AN"
+    },
+    {
+      "code": "AN 4.161",
+      "title": "Trumpas paaiškinimas (Saṁkhittasuttaṃ, AN 4.161)",
+      "url": "https://suttacentral.net/an4.161/lt/piyadassi",
+      "date": "2026-12-06",
+      "source": "SuttaCentral",
+      "topics": [
+        "Praktika"
+      ],
+      "collection": "AN"
+    },
+    {
+      "code": "AN 4.163",
+      "title": "Sutta apie atgrasumą (Asubhasuttaṃ, AN 4.163)",
+      "url": "https://suttacentral.net/an4.163/lt/piyadassi",
+      "date": "2026-12-06",
+      "source": "SuttaCentral",
+      "topics": [
+        "Praktika",
+        "Atgrasumas (asubha)",
+        "Maisto šlykštumas (āhāre paṭikūlasaññā)",
+        "Mirties kontempliacija (maraṇānussati)",
+        "Nepastovumas (anicca)",
+        "Džhana (jhāna)",
+        "Stiprybės (balā)"
+      ],
+      "collection": "AN"
+    },
     {
       "code": "SN 12.12",
       "title": "Su Molijaphaguna (Moḷiyaphaggunasuttaṃ, SN 12.12)",
@@ -102,91 +217,6 @@
       "title": "Juslinių malonumų jungas (Kāmayogasuttaṃ, Iti 96)",
       "url": "https://suttacentral.net/iti96/lt/piyadassi",
       "date": "2025-02-24",
-      "source": "SuttaCentral",
-      "topics": []
-    },
-    {
-      "code": "Iti 95",
-      "title": "Juslinių malonumų pasauliai (Kāmūpapattisuttaṃ, Iti 95)",
-      "url": "https://suttacentral.net/iti95/lt/piyadassi",
-      "date": "2025-02-24",
-      "source": "SuttaCentral",
-      "topics": []
-    },
-    {
-      "code": "Iti 94",
-      "title": "Tyrinėjimas (Upaparikkhasuttaṃ, Iti 94)",
-      "url": "https://suttacentral.net/iti94/lt/piyadassi",
-      "date": "2025-02-24",
-      "source": "SuttaCentral",
-      "topics": [
-        "Praktika"
-      ]
-    },
-    {
-      "code": "Iti 93",
-      "title": "Ugnis (Aggisuttaṃ, Iti 93)",
-      "url": "https://suttacentral.net/iti93/lt/piyadassi",
-      "date": "2025-02-24",
-      "source": "SuttaCentral",
-      "topics": [
-        "Teršalai (kilesā)"
-      ]
-    },
-    {
-      "code": "Iti 92",
-      "title": "Viršutinių apdarų kraštas (Saṅghāṭikaṇṇasuttaṃ, Iti 92)",
-      "url": "https://suttacentral.net/iti92/lt/piyadassi",
-      "date": "2025-02-24",
-      "source": "SuttaCentral",
-      "topics": []
-    },
-    {
-      "code": "Iti 91",
-      "title": "Gyvenimo būdas (Jīvikasuttaṃ, Iti 91)",
-      "url": "https://suttacentral.net/iti91/lt/piyadassi",
-      "date": "2025-02-24",
-      "source": "SuttaCentral",
-      "topics": []
-    },
-    {
-      "code": "Iti 90",
-      "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, Iti 90)",
-      "url": "https://suttacentral.net/iti90/lt/piyadassi",
-      "date": "2025-02-24",
-      "source": "SuttaCentral",
-      "topics": [
-        "Bendruomenė (Saṅgha)",
-        "Buda",
-        "Mokymas (Dhamma)"
-      ]
-    },
-    {
-      "code": "Iti 88",
-      "title": "Vidinės dėmės (Antarāmalasuttaṃ, Iti 88)",
-      "url": "https://suttacentral.net/iti88/lt/piyadassi",
-      "date": "2025-01-14",
-      "source": "SuttaCentral",
-      "topics": [
-        "Godumas (lobha)",
-        "Neapykanta (dosa)",
-        "Paklydimas (moha)",
-        "Teršalai (kilesā)"
-      ]
-    },
-    {
-      "code": "Iti 87",
-      "title": "Aptemdina (Andhakaraṇasuttaṃ, Iti 87)",
-      "url": "https://suttacentral.net/iti87/lt/piyadassi",
-      "date": "2025-01-14",
-      "source": "SuttaCentral",
-      "topics": []
-    },
-    {
-      "code": "Iti 86",
-      "title": "Praktikuojantis Dhammą darnoje su Dhamma (Dhammānudhammapaṭipannasuttaṃ, Iti 86)",
-      "url": "https://suttacentral.net/iti86/lt/piyadassi",
-      "date": "2025-01-14",
       "source": "SuttaCentral",
       "topics": []
     }
@@ -935,7 +965,7 @@
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Nepastovumas (anicca) (anicca)"
+            "Nepastovumas (anicca)"
           ],
           "collection": "SN"
         },
@@ -1048,6 +1078,28 @@
             "Ištrukimas (nissaraṇa)",
             "Kartumas (ādīnava)",
             "Saldybė (assāda)"
+          ],
+          "collection": "SN"
+        },
+        {
+          "code": "SN 22.32",
+          "title": "Trapu (Pabhaṅgusuttaṃ, SN 22.32)",
+          "url": "https://suttacentral.net/sn22.32/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Penki sandai (khandhā)"
+          ],
+          "collection": "SN"
+        },
+        {
+          "code": "SN 22.33",
+          "title": "Ne jūsų (Natumhākasuttaṃ, SN 22.33)",
+          "url": "https://suttacentral.net/sn22.33/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Nesavastingumas (anattā)"
           ],
           "collection": "SN"
         },
@@ -1273,6 +1325,32 @@
           "source": "SuttaCentral",
           "topics": [
             "Teršalai (kilesā)"
+          ],
+          "collection": "SN"
+        },
+        {
+          "code": "SN 35.85",
+          "title": "Pasaulis yra tusčias (Suññatalokasuttaṃ, SN 35.85)",
+          "url": "https://suttacentral.net/sn35.85/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Nesavastingumas (anattā)",
+            "Tuštuma"
+          ],
+          "collection": "SN"
+        },
+        {
+          "code": "SN 35.136",
+          "title": "Mėgavimasis materialiomis formomis (Paṭhamarūpārāmasuttaṃ, SN 35.136)",
+          "url": "https://suttacentral.net/sn35.136/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Ištrukimas (nissaraṇa)",
+            "Kartumas (ādīnava)",
+            "Saldybė (assāda)",
+            "Penki sandai (khandhā)"
           ],
           "collection": "SN"
         },
@@ -1900,6 +1978,20 @@
           "collection": "AN"
         },
         {
+          "code": "AN 3.104",
+          "title": "Pirmoji sutta apie saldybę (Paṭhamaassādasuttaṃ, AN 3.104)",
+          "url": "https://suttacentral.net/an3.104/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Ištrukimas (nissaraṇa)",
+            "Kartumas (ādīnava)",
+            "Saldybė (assāda)",
+            "Pasaulis"
+          ],
+          "collection": "AN"
+        },
+        {
           "code": "AN 3.130",
           "title": "Antroji sutta su Anuruddha (Uppādāsuttaṃ, AN 3.130)",
           "url": "https://suttacentral.net/an3.130/lt/piyadassi",
@@ -1920,6 +2012,20 @@
             "Dukkha",
             "Nepastovumas (anicca)",
             "Nesavastingumas (anattā)"
+          ],
+          "collection": "AN"
+        },
+        {
+          "code": "AN 4.34",
+          "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, AN 4.34)",
+          "url": "https://suttacentral.net/an4.34/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Tikėjimas",
+            "Bendruomenė (Saṅgha)",
+            "Buda",
+            "Mokymas (Dhamma)"
           ],
           "collection": "AN"
         },
@@ -2051,6 +2157,45 @@
           "source": "SuttaCentral",
           "topics": [
             "Praktika"
+          ],
+          "collection": "AN"
+        },
+        {
+          "code": "AN 4.161",
+          "title": "Trumpas paaiškinimas (Saṁkhittasuttaṃ, AN 4.161)",
+          "url": "https://suttacentral.net/an4.161/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika"
+          ],
+          "collection": "AN"
+        },
+        {
+          "code": "AN 4.162",
+          "title": "Detalus paaiškinimas (Vitthārasuttaṃ, AN 4.162)",
+          "url": "https://suttacentral.net/an4.162/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika"
+          ],
+          "collection": "AN"
+        },
+        {
+          "code": "AN 4.163",
+          "title": "Sutta apie atgrasumą (Asubhasuttaṃ, AN 4.163)",
+          "url": "https://suttacentral.net/an4.163/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika",
+            "Atgrasumas (asubha)",
+            "Maisto šlykštumas (āhāre paṭikūlasaññā)",
+            "Mirties kontempliacija (maraṇānussati)",
+            "Nepastovumas (anicca)",
+            "Džhana (jhāna)",
+            "Stiprybės (balā)"
           ],
           "collection": "AN"
         },
@@ -3714,20 +3859,6 @@
       "title": "Atgrasumas (asubha)",
       "items": [
         {
-          "code": "AN 10.60",
-          "title": "Girimānanda (Girimānandasuttaṃ, AN 10.60)",
-          "url": "https://suttacentral.net/an10.60/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Atgrasumas (asubha)",
-            "Atida kvėpavimui (ānāpānassati)",
-            "Kartumas (ādīnava)",
-            "Nepastovumas (anicca)",
-            "Nesavastingumas (anattā)"
-          ]
-        },
-        {
           "code": "SN 46.67",
           "title": "Sutta apie atgrasumą (Asubhasuttaṃ, SN 46.67)",
           "url": "https://suttacentral.net/sn46.67/lt/piyadassi",
@@ -3737,13 +3868,24 @@
             "Atgrasumas (asubha)",
             "Meditacija"
           ]
-        }
-      ]
-    },
-    {
-      "id": "tema-atida-kvėpavimui-ānāpānassati",
-      "title": "Atida kvėpavimui (ānāpānassati)",
-      "items": [
+        },
+        {
+          "code": "AN 4.163",
+          "title": "Sutta apie atgrasumą (Asubhasuttaṃ, AN 4.163)",
+          "url": "https://suttacentral.net/an4.163/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika",
+            "Atgrasumas (asubha)",
+            "Maisto šlykštumas (āhāre paṭikūlasaññā)",
+            "Mirties kontempliacija (maraṇānussati)",
+            "Nepastovumas (anicca)",
+            "Džhana (jhāna)",
+            "Stiprybės (balā)"
+          ],
+          "collection": "AN"
+        },
         {
           "code": "AN 10.60",
           "title": "Girimānanda (Girimānandasuttaṃ, AN 10.60)",
@@ -3757,7 +3899,13 @@
             "Nepastovumas (anicca)",
             "Nesavastingumas (anattā)"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "tema-atida-kvėpavimui-ānāpānassati",
+      "title": "Atida kvėpavimui (ānāpānassati)",
+      "items": [
         {
           "code": "SN 46.66",
           "title": "Sutta apie kvėpavimą (Ānāpānasuttaṃ, SN 46.66)",
@@ -3846,6 +3994,20 @@
             "Atida kvėpavimui (ānāpānassati)",
             "Meditacija"
           ]
+        },
+        {
+          "code": "AN 10.60",
+          "title": "Girimānanda (Girimānandasuttaṃ, AN 10.60)",
+          "url": "https://suttacentral.net/an10.60/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Atgrasumas (asubha)",
+            "Atida kvėpavimui (ānāpānassati)",
+            "Kartumas (ādīnava)",
+            "Nepastovumas (anicca)",
+            "Nesavastingumas (anattā)"
+          ]
         }
       ]
     },
@@ -3888,9 +4050,9 @@
       "title": "Atminimai (anussati)",
       "items": [
         {
-          "code": "AN 6.10",
-          "title": "Su Mahanama (Mahānāmasutta, AN 6.10)",
-          "url": "https://suttacentral.net/an6.10/lt/piyadassi",
+          "code": "AN 6.9",
+          "title": "Atminimo rūšys (Anussatiṭṭhānasuttaṃ, AN 6.9)",
+          "url": "https://suttacentral.net/an6.9/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -3898,9 +4060,9 @@
           ]
         },
         {
-          "code": "AN 6.9",
-          "title": "Atminimo rūšys (Anussatiṭṭhānasuttaṃ, AN 6.9)",
-          "url": "https://suttacentral.net/an6.9/lt/piyadassi",
+          "code": "AN 6.10",
+          "title": "Su Mahanama (Mahānāmasutta, AN 6.10)",
+          "url": "https://suttacentral.net/an6.10/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -3942,6 +4104,20 @@
           ]
         },
         {
+          "code": "AN 4.34",
+          "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, AN 4.34)",
+          "url": "https://suttacentral.net/an4.34/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Tikėjimas",
+            "Bendruomenė (Saṅgha)",
+            "Buda",
+            "Mokymas (Dhamma)"
+          ],
+          "collection": "AN"
+        },
+        {
           "code": "Iti 90",
           "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, Iti 90)",
           "url": "https://suttacentral.net/iti90/lt/piyadassi",
@@ -3959,16 +4135,6 @@
       "id": "tema-buda",
       "title": "Buda",
       "items": [
-        {
-          "code": "AN 10.21",
-          "title": "Liūto riaumojimas (Sīhanādasuttaṃ, AN 10.21)",
-          "url": "https://suttacentral.net/an10.21/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Buda"
-          ]
-        },
         {
           "code": "MN 91",
           "title": "Apie Brahmajų (Brahmāyusuttaṃ, MN 91)",
@@ -3992,6 +4158,30 @@
           ]
         },
         {
+          "code": "AN 4.34",
+          "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, AN 4.34)",
+          "url": "https://suttacentral.net/an4.34/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Tikėjimas",
+            "Bendruomenė (Saṅgha)",
+            "Buda",
+            "Mokymas (Dhamma)"
+          ],
+          "collection": "AN"
+        },
+        {
+          "code": "AN 10.21",
+          "title": "Liūto riaumojimas (Sīhanādasuttaṃ, AN 10.21)",
+          "url": "https://suttacentral.net/an10.21/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Buda"
+          ]
+        },
+        {
           "code": "Iti 90",
           "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, Iti 90)",
           "url": "https://suttacentral.net/iti90/lt/piyadassi",
@@ -4009,57 +4199,6 @@
       "id": "tema-dorovė",
       "title": "Dorovė",
       "items": [
-        {
-          "code": "AN 10.176",
-          "title": "Čunda (Cundasuttaṃ, AN 10.176)",
-          "url": "https://suttacentral.net/an10.176/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Dorovė"
-          ]
-        },
-        {
-          "code": "AN 3.65",
-          "title": "Kėsamutyje (Kesamuttisuttaṃ, AN3.65)",
-          "url": "https://suttacentral.net/an3.65/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Dorovė",
-            "Kamma"
-          ]
-        },
-        {
-          "code": "AN 4.73",
-          "title": "Apie gerą žmogų (Sappurisasuttaṃ, AN 4.73)",
-          "url": "https://suttacentral.net/an4.73/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Dorovė"
-          ]
-        },
-        {
-          "code": "AN 5.213",
-          "title": "Apie dorovę (Sīlasuttaṃ, AN 5.213)",
-          "url": "https://suttacentral.net/an5.213/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Dorovė"
-          ]
-        },
-        {
-          "code": "AN 5.37",
-          "title": "Sutta apie maistą (bhojanasuttaṃ, AN 5.37)",
-          "url": "https://suttacentral.net/an5.37/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Dorovė"
-          ]
-        },
         {
           "code": "DN 2",
           "title": "Atsiskyrimo vaisiai (Sāmaññaphalasuttaṃ, DN 2)",
@@ -4095,6 +4234,27 @@
           ]
         },
         {
+          "code": "AN 3.65",
+          "title": "Kėsamutyje (Kesamuttisuttaṃ, AN3.65)",
+          "url": "https://suttacentral.net/an3.65/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Dorovė",
+            "Kamma"
+          ]
+        },
+        {
+          "code": "AN 4.73",
+          "title": "Apie gerą žmogų (Sappurisasuttaṃ, AN 4.73)",
+          "url": "https://suttacentral.net/an4.73/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Dorovė"
+          ]
+        },
+        {
           "code": "AN 4.148",
           "title": "Blogi elgesiai (Duccaritasuttaṃ, AN 4.148)",
           "url": "https://suttacentral.net/an4.148/lt/piyadassi",
@@ -4108,6 +4268,36 @@
           "code": "AN 4.149",
           "title": "Geri elgesiai (Duccaritasuttaṃ, AN 4.149)",
           "url": "https://suttacentral.net/an4.149/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Dorovė"
+          ]
+        },
+        {
+          "code": "AN 5.37",
+          "title": "Sutta apie maistą (bhojanasuttaṃ, AN 5.37)",
+          "url": "https://suttacentral.net/an5.37/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Dorovė"
+          ]
+        },
+        {
+          "code": "AN 5.213",
+          "title": "Apie dorovę (Sīlasuttaṃ, AN 5.213)",
+          "url": "https://suttacentral.net/an5.213/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Dorovė"
+          ]
+        },
+        {
+          "code": "AN 10.176",
+          "title": "Čunda (Cundasuttaṃ, AN 10.176)",
+          "url": "https://suttacentral.net/an10.176/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -4161,9 +4351,9 @@
       "title": "Dosnumas",
       "items": [
         {
-          "code": "AN 6.37",
-          "title": "Dovanojimas pasižymintis šešiais bruožais (chaḷaṅgadānasuttaṃ, AN 6.37)",
-          "url": "https://suttacentral.net/an6.37/lt/piyadassi",
+          "code": "SN 1.42",
+          "title": "Duodantis ką? (Kiṃdadasuttaṃ, SN 1.42)",
+          "url": "https://suttacentral.net/sn1.42/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -4171,9 +4361,19 @@
           ]
         },
         {
-          "code": "SN 1.42",
-          "title": "Duodantis ką? (Kiṃdadasuttaṃ, SN 1.42)",
-          "url": "https://suttacentral.net/sn1.42/lt/piyadassi",
+          "code": "AN 5.148",
+          "title": "Gero žmogaus dovanos (Sappurisadānasuttaṃ, AN 5.148)",
+          "url": "https://suttacentral.net/an5.148/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Dosnumas"
+          ]
+        },
+        {
+          "code": "AN 6.37",
+          "title": "Dovanojimas pasižymintis šešiais bruožais (chaḷaṅgadānasuttaṃ, AN 6.37)",
+          "url": "https://suttacentral.net/an6.37/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -4204,16 +4404,6 @@
           "code": "Iti 98",
           "title": "Dovanos (Dānasuttaṃ, Iti 98)",
           "url": "https://suttacentral.net/iti98/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Dosnumas"
-          ]
-        },
-        {
-          "code": "AN 5.148",
-          "title": "Gero žmogaus dovanos (Sappurisadānasuttaṃ, AN 5.148)",
-          "url": "https://suttacentral.net/an5.148/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -4257,16 +4447,6 @@
           ]
         },
         {
-          "code": "SN 35.11",
-          "title": "Išorinės jutimo sritys nepatenkinamos ir praeity, ir ateity (Bāhiradukkhātītānāgatasuttaṃ, SN 35.11)",
-          "url": "https://suttacentral.net/sn35.11/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Dukkha"
-          ]
-        },
-        {
           "code": "SN 35.2",
           "title": "Vidinės jutimo sritys nepatenkinamos (Ajjhattadukkhasuttaṃ, SN 35.2)",
           "url": "https://suttacentral.net/sn35.2/lt/piyadassi",
@@ -4290,6 +4470,16 @@
           "code": "SN 35.8",
           "title": "Vidinės jutimo sritys nepatenkinamos ir praeity, ir ateity (Ajjhattadukkhātītānāgatasuttaṃ, SN 35.8)",
           "url": "https://suttacentral.net/sn35.8/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Dukkha"
+          ]
+        },
+        {
+          "code": "SN 35.11",
+          "title": "Išorinės jutimo sritys nepatenkinamos ir praeity, ir ateity (Bāhiradukkhātītānāgatasuttaṃ, SN 35.11)",
+          "url": "https://suttacentral.net/sn35.11/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -4347,6 +4537,23 @@
           "topics": [
             "Džhana (jhāna)"
           ]
+        },
+        {
+          "code": "AN 4.163",
+          "title": "Sutta apie atgrasumą (Asubhasuttaṃ, AN 4.163)",
+          "url": "https://suttacentral.net/an4.163/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika",
+            "Atgrasumas (asubha)",
+            "Maisto šlykštumas (āhāre paṭikūlasaññā)",
+            "Mirties kontempliacija (maraṇānussati)",
+            "Nepastovumas (anicca)",
+            "Džhana (jhāna)",
+            "Stiprybės (balā)"
+          ],
+          "collection": "AN"
         }
       ]
     },
@@ -4372,13 +4579,25 @@
       "title": "Geraširdiškumas (mettā)",
       "items": [
         {
-          "code": "AN 11.15",
-          "title": "Palankūs geraširdiškumo vaisiai (Mettāsuttaṃ, AN 11.15)",
-          "url": "https://suttacentral.net/an11.15/lt/piyadassi",
+          "code": "MN 21",
+          "title": "Palyginimas su pjūklu (Kakacūpamasuttaṃ, MN 21)",
+          "url": "https://suttacentral.net/mn21/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Geraširdiškumas (mettā)"
+            "Geraširdiškumas (mettā)",
+            "Kalba"
+          ]
+        },
+        {
+          "code": "SN 46.62",
+          "title": "Sutta apie geraširdiškumą (Mettāsuttaṃ, SN 46.62)",
+          "url": "https://suttacentral.net/sn46.62/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Geraširdiškumas (mettā)",
+            "Meditacija"
           ]
         },
         {
@@ -4403,25 +4622,13 @@
           ]
         },
         {
-          "code": "MN 21",
-          "title": "Palyginimas su pjūklu (Kakacūpamasuttaṃ, MN 21)",
-          "url": "https://suttacentral.net/mn21/lt/piyadassi",
+          "code": "AN 11.15",
+          "title": "Palankūs geraširdiškumo vaisiai (Mettāsuttaṃ, AN 11.15)",
+          "url": "https://suttacentral.net/an11.15/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Geraširdiškumas (mettā)",
-            "Kalba"
-          ]
-        },
-        {
-          "code": "SN 46.62",
-          "title": "Sutta apie geraširdiškumą (Mettāsuttaṃ, SN 46.62)",
-          "url": "https://suttacentral.net/sn46.62/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Geraširdiškumas (mettā)",
-            "Meditacija"
+            "Geraširdiškumas (mettā)"
           ]
         },
         {
@@ -4542,6 +4749,34 @@
           ]
         },
         {
+          "code": "SN 35.136",
+          "title": "Mėgavimasis materialiomis formomis (Paṭhamarūpārāmasuttaṃ, SN 35.136)",
+          "url": "https://suttacentral.net/sn35.136/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Ištrukimas (nissaraṇa)",
+            "Kartumas (ādīnava)",
+            "Saldybė (assāda)",
+            "Penki sandai (khandhā)"
+          ],
+          "collection": "SN"
+        },
+        {
+          "code": "AN 3.104",
+          "title": "Pirmoji sutta apie saldybę (Paṭhamaassādasuttaṃ, AN 3.104)",
+          "url": "https://suttacentral.net/an3.104/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Ištrukimas (nissaraṇa)",
+            "Kartumas (ādīnava)",
+            "Saldybė (assāda)",
+            "Pasaulis"
+          ],
+          "collection": "AN"
+        },
+        {
           "code": "Iti 72",
           "title": "Reikia ištrūkti (Nissaraṇiyasuttaṃ, Iti 72)",
           "url": "https://suttacentral.net/iti72/lt/piyadassi",
@@ -4636,16 +4871,6 @@
       "title": "Kalba",
       "items": [
         {
-          "code": "AN 5.198",
-          "title": "Kalba (Vācāsuttaṃ, AN 5.198)",
-          "url": "https://suttacentral.net/an5.198/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Kalba"
-          ]
-        },
-        {
           "code": "MN 21",
           "title": "Palyginimas su pjūklu (Kakacūpamasuttaṃ, MN 21)",
           "url": "https://suttacentral.net/mn21/lt/piyadassi",
@@ -4665,6 +4890,16 @@
           "topics": [
             "Kalba"
           ]
+        },
+        {
+          "code": "AN 5.198",
+          "title": "Kalba (Vācāsuttaṃ, AN 5.198)",
+          "url": "https://suttacentral.net/an5.198/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Kalba"
+          ]
         }
       ]
     },
@@ -4673,13 +4908,12 @@
       "title": "Kamma",
       "items": [
         {
-          "code": "AN 3.65",
-          "title": "Kėsamutyje (Kesamuttisuttaṃ, AN3.65)",
-          "url": "https://suttacentral.net/an3.65/lt/piyadassi",
+          "code": "MN 57",
+          "title": "Šuns įžadai (Kukkuravatikasuttaṃ, MN 57)",
+          "url": "https://suttacentral.net/mn57/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Dorovė",
             "Kamma"
           ]
         },
@@ -4690,6 +4924,17 @@
           "date": null,
           "source": "SuttaCentral",
           "topics": [
+            "Kamma"
+          ]
+        },
+        {
+          "code": "AN 3.65",
+          "title": "Kėsamutyje (Kesamuttisuttaṃ, AN3.65)",
+          "url": "https://suttacentral.net/an3.65/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Dorovė",
             "Kamma"
           ]
         },
@@ -4785,16 +5030,6 @@
             "Kamma",
             "Pažiūros (diṭṭhi)"
           ]
-        },
-        {
-          "code": "MN 57",
-          "title": "Šuns įžadai (Kukkuravatikasuttaṃ, MN 57)",
-          "url": "https://suttacentral.net/mn57/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Kamma"
-          ]
         }
       ]
     },
@@ -4802,20 +5037,6 @@
       "id": "tema-kartumas-ādīnava",
       "title": "Kartumas (ādīnava)",
       "items": [
-        {
-          "code": "AN 10.60",
-          "title": "Girimānanda (Girimānandasuttaṃ, AN 10.60)",
-          "url": "https://suttacentral.net/an10.60/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Atgrasumas (asubha)",
-            "Atida kvėpavimui (ānāpānassati)",
-            "Kartumas (ādīnava)",
-            "Nepastovumas (anicca)",
-            "Nesavastingumas (anattā)"
-          ]
-        },
         {
           "code": "MN 13",
           "title": "Didžioji sutta apie kalną kančios (Mahādukkhakkhandhasuttaṃ, MN 13)",
@@ -4860,6 +5081,48 @@
             "Ištrukimas (nissaraṇa)",
             "Kartumas (ādīnava)",
             "Saldybė (assāda)"
+          ]
+        },
+        {
+          "code": "SN 35.136",
+          "title": "Mėgavimasis materialiomis formomis (Paṭhamarūpārāmasuttaṃ, SN 35.136)",
+          "url": "https://suttacentral.net/sn35.136/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Ištrukimas (nissaraṇa)",
+            "Kartumas (ādīnava)",
+            "Saldybė (assāda)",
+            "Penki sandai (khandhā)"
+          ],
+          "collection": "SN"
+        },
+        {
+          "code": "AN 3.104",
+          "title": "Pirmoji sutta apie saldybę (Paṭhamaassādasuttaṃ, AN 3.104)",
+          "url": "https://suttacentral.net/an3.104/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Ištrukimas (nissaraṇa)",
+            "Kartumas (ādīnava)",
+            "Saldybė (assāda)",
+            "Pasaulis"
+          ],
+          "collection": "AN"
+        },
+        {
+          "code": "AN 10.60",
+          "title": "Girimānanda (Girimānandasuttaṃ, AN 10.60)",
+          "url": "https://suttacentral.net/an10.60/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Atgrasumas (asubha)",
+            "Atida kvėpavimui (ānāpānassati)",
+            "Kartumas (ādīnava)",
+            "Nepastovumas (anicca)",
+            "Nesavastingumas (anattā)"
           ]
         }
       ]
@@ -4922,6 +5185,23 @@
             "Maisto šlykštumas (āhāre paṭikūlasaññā)",
             "Meditacija"
           ]
+        },
+        {
+          "code": "AN 4.163",
+          "title": "Sutta apie atgrasumą (Asubhasuttaṃ, AN 4.163)",
+          "url": "https://suttacentral.net/an4.163/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika",
+            "Atgrasumas (asubha)",
+            "Maisto šlykštumas (āhāre paṭikūlasaññā)",
+            "Mirties kontempliacija (maraṇānussati)",
+            "Nepastovumas (anicca)",
+            "Džhana (jhāna)",
+            "Stiprybės (balā)"
+          ],
+          "collection": "AN"
         }
       ]
     },
@@ -4938,6 +5218,26 @@
           "topics": [
             "Mara (Māra)",
             "Meditacija"
+          ]
+        },
+        {
+          "code": "SN 4.1",
+          "title": "Askezė (Tapokammasuttaṃ, SN 4.1)",
+          "url": "https://suttacentral.net/sn4.1/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Mara (Māra)"
+          ]
+        },
+        {
+          "code": "SN 4.2",
+          "title": "Dramblių karaliaus forma (Hatthirājavaṇṇasuttaṃ, SN 4.2)",
+          "url": "https://suttacentral.net/sn4.2/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Mara (Māra)"
           ]
         },
         {
@@ -4998,26 +5298,6 @@
             "Paklydimas (moha)",
             "Teršalai (kilesā)"
           ]
-        },
-        {
-          "code": "SN 4.1",
-          "title": "Askezė (Tapokammasuttaṃ, SN 4.1)",
-          "url": "https://suttacentral.net/sn4.1/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Mara (Māra)"
-          ]
-        },
-        {
-          "code": "SN 4.2",
-          "title": "Dramblių karaliaus forma (Hatthirājavaṇṇasuttaṃ, SN 4.2)",
-          "url": "https://suttacentral.net/sn4.2/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Mara (Māra)"
-          ]
         }
       ]
     },
@@ -5025,87 +5305,6 @@
       "id": "tema-meditacija",
       "title": "Meditacija",
       "items": [
-        {
-          "code": "AN 1.296-305",
-          "title": "Viena dhamma (1) (Ekadhamma, AN 1.296-305)",
-          "url": "https://suttacentral.net/an1.296-305/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Meditacija"
-          ]
-        },
-        {
-          "code": "AN 1.306-315",
-          "title": "Viena dhamma (2) (Ekadhamma, AN 1.306-315)",
-          "url": "https://suttacentral.net/an1.306-315/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Meditacija"
-          ]
-        },
-        {
-          "code": "AN 4.170",
-          "title": "Sykiu (Yuganaddhasuttaṃ, AN 4.170)",
-          "url": "https://suttacentral.net/an4.170/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Meditacija",
-            "Praktika"
-          ]
-        },
-        {
-          "code": "AN 4.41",
-          "title": "Sutelkties lavinimas (Samādhibhāvanāsuttaṃ, AN 4.41)",
-          "url": "https://suttacentral.net/an4.41/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Meditacija"
-          ]
-        },
-        {
-          "code": "AN 5.61",
-          "title": "Pirmoji sutta apie suvokimus (Paṭhamasaññāsuttaṃ, AN 5.61)",
-          "url": "https://suttacentral.net/an5.61/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Meditacija"
-          ]
-        },
-        {
-          "code": "AN 5.62",
-          "title": "Antroji sutta apie suvokimus (Dutiyasaññāsuttaṃ, AN 5.62)",
-          "url": "https://suttacentral.net/an5.62/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Meditacija"
-          ]
-        },
-        {
-          "code": "AN 7.71",
-          "title": "Lavinimas (Bhāvanāsuttaṃ, AN 7.71)",
-          "url": "https://suttacentral.net/an7.71/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Meditacija"
-          ]
-        },
-        {
-          "code": "AN 9.3",
-          "title": "Apie Meghiją (Meghiyasuttaṃ, AN 9.3)",
-          "url": "https://suttacentral.net/an9.3/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Meditacija"
-          ]
-        },
         {
           "code": "DN 2",
           "title": "Atsiskyrimo vaisiai (Sāmaññaphalasuttaṃ, DN 2)",
@@ -5128,16 +5327,6 @@
           "source": "SuttaCentral",
           "topics": [
             "Atidos sritys",
-            "Meditacija"
-          ]
-        },
-        {
-          "code": "MN 119",
-          "title": "Atida kūnui (Kāyagatāsatisuttaṃ, MN 119)",
-          "url": "https://suttacentral.net/mn119/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
             "Meditacija"
           ]
         },
@@ -5166,6 +5355,16 @@
           "code": "MN 62",
           "title": "Ilgesnis pamokymas Rahulai (Mahārāhulovādasuttaṃ, MN 62)",
           "url": "https://suttacentral.net/mn62/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Meditacija"
+          ]
+        },
+        {
+          "code": "MN 119",
+          "title": "Atida kūnui (Kāyagatāsatisuttaṃ, MN 119)",
+          "url": "https://suttacentral.net/mn119/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -5409,9 +5608,90 @@
           ]
         },
         {
+          "code": "AN 1.296-305",
+          "title": "Viena dhamma (1) (Ekadhamma, AN 1.296-305)",
+          "url": "https://suttacentral.net/an1.296-305/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Meditacija"
+          ]
+        },
+        {
+          "code": "AN 1.306-315",
+          "title": "Viena dhamma (2) (Ekadhamma, AN 1.306-315)",
+          "url": "https://suttacentral.net/an1.306-315/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Meditacija"
+          ]
+        },
+        {
+          "code": "AN 4.41",
+          "title": "Sutelkties lavinimas (Samādhibhāvanāsuttaṃ, AN 4.41)",
+          "url": "https://suttacentral.net/an4.41/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Meditacija"
+          ]
+        },
+        {
+          "code": "AN 4.170",
+          "title": "Sykiu (Yuganaddhasuttaṃ, AN 4.170)",
+          "url": "https://suttacentral.net/an4.170/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Meditacija",
+            "Praktika"
+          ]
+        },
+        {
           "code": "AN 5.29",
           "title": "Meditacija vaikščiojant (Caṅkamasuttaṃ, AN 5.29)",
           "url": "https://suttacentral.net/an5.29/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Meditacija"
+          ]
+        },
+        {
+          "code": "AN 5.61",
+          "title": "Pirmoji sutta apie suvokimus (Paṭhamasaññāsuttaṃ, AN 5.61)",
+          "url": "https://suttacentral.net/an5.61/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Meditacija"
+          ]
+        },
+        {
+          "code": "AN 5.62",
+          "title": "Antroji sutta apie suvokimus (Dutiyasaññāsuttaṃ, AN 5.62)",
+          "url": "https://suttacentral.net/an5.62/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Meditacija"
+          ]
+        },
+        {
+          "code": "AN 7.71",
+          "title": "Lavinimas (Bhāvanāsuttaṃ, AN 7.71)",
+          "url": "https://suttacentral.net/an7.71/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Meditacija"
+          ]
+        },
+        {
+          "code": "AN 9.3",
+          "title": "Apie Meghiją (Meghiyasuttaṃ, AN 9.3)",
+          "url": "https://suttacentral.net/an9.3/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -5435,6 +5715,34 @@
       "title": "Mirties kontempliacija (maraṇānussati)",
       "items": [
         {
+          "code": "SN 46.68",
+          "title": "Sutta apie mirtį (Maraṇasuttaṃ, SN 46.68)",
+          "url": "https://suttacentral.net/sn46.68/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Meditacija",
+            "Mirties kontempliacija (maraṇānussati)"
+          ]
+        },
+        {
+          "code": "AN 4.163",
+          "title": "Sutta apie atgrasumą (Asubhasuttaṃ, AN 4.163)",
+          "url": "https://suttacentral.net/an4.163/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika",
+            "Atgrasumas (asubha)",
+            "Maisto šlykštumas (āhāre paṭikūlasaññā)",
+            "Mirties kontempliacija (maraṇānussati)",
+            "Nepastovumas (anicca)",
+            "Džhana (jhāna)",
+            "Stiprybės (balā)"
+          ],
+          "collection": "AN"
+        },
+        {
           "code": "AN 6.19",
           "title": "Pirmoji sutta apie mirties kontempliacija (Paṭhamamaraṇassatisuttaṃ, AN 6.19)",
           "url": "https://suttacentral.net/an6.19/lt/piyadassi",
@@ -5451,17 +5759,6 @@
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Mirties kontempliacija (maraṇānussati)"
-          ]
-        },
-        {
-          "code": "SN 46.68",
-          "title": "Sutta apie mirtį (Maraṇasuttaṃ, SN 46.68)",
-          "url": "https://suttacentral.net/sn46.68/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Meditacija",
             "Mirties kontempliacija (maraṇānussati)"
           ]
         }
@@ -5484,6 +5781,20 @@
           ]
         },
         {
+          "code": "AN 4.34",
+          "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, AN 4.34)",
+          "url": "https://suttacentral.net/an4.34/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Tikėjimas",
+            "Bendruomenė (Saṅgha)",
+            "Buda",
+            "Mokymas (Dhamma)"
+          ],
+          "collection": "AN"
+        },
+        {
           "code": "Iti 90",
           "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, Iti 90)",
           "url": "https://suttacentral.net/iti90/lt/piyadassi",
@@ -5502,9 +5813,9 @@
       "title": "Mokymas ir Disciplina",
       "items": [
         {
-          "code": "AN 8.19",
-          "title": "Paharadai (Pahārādasuttaṃ, AN 8.19)",
-          "url": "https://suttacentral.net/an8.19/lt/piyadassi",
+          "code": "AN 3.22",
+          "title": "Ligoniai (Gilānasuttaṃ, AN 3.22)",
+          "url": "https://suttacentral.net/an3.22/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -5512,9 +5823,9 @@
           ]
         },
         {
-          "code": "AN 3.22",
-          "title": "Ligoniai (Gilānasuttaṃ, AN 3.22)",
-          "url": "https://suttacentral.net/an3.22/lt/piyadassi",
+          "code": "AN 8.19",
+          "title": "Paharadai (Pahārādasuttaṃ, AN 8.19)",
+          "url": "https://suttacentral.net/an8.19/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -5599,17 +5910,13 @@
       "title": "Nepastovumas (anicca)",
       "items": [
         {
-          "code": "AN 10.60",
-          "title": "Girimānanda (Girimānandasuttaṃ, AN 10.60)",
-          "url": "https://suttacentral.net/an10.60/lt/piyadassi",
+          "code": "SN 22.9",
+          "title": "Nepastovu praeity, ateity ir dabarty (Kālattayaaniccasuttaṃ, SN 22.9)",
+          "url": "https://suttacentral.net/sn22.9/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Atgrasumas (asubha)",
-            "Atida kvėpavimui (ānāpānassati)",
-            "Kartumas (ādīnava)",
-            "Nepastovumas (anicca)",
-            "Nesavastingumas (anattā)"
+            "Nepastovumas (anicca)"
           ]
         },
         {
@@ -5643,16 +5950,6 @@
           ]
         },
         {
-          "code": "SN 35.10",
-          "title": "Išorinės jutimo sritys nepastovios ir praeity, ir ateity (Bāhirāniccātītānāgatasuttaṃ, SN 35.10)",
-          "url": "https://suttacentral.net/sn35.10/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Nepastovumas (anicca)"
-          ]
-        },
-        {
           "code": "SN 35.4",
           "title": "Išorinės jutimo sritys nepastovios (Bāhirāniccasuttaṃ, SN 35.4)",
           "url": "https://suttacentral.net/sn35.4/lt/piyadassi",
@@ -5666,6 +5963,16 @@
           "code": "SN 35.7",
           "title": "Vidinės jutimo sritys nepastovios ir praeity, ir ateity (Ajjhattāniccātītānāgatasuttaṃ, SN 35.7)",
           "url": "https://suttacentral.net/sn35.7/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Nepastovumas (anicca)"
+          ]
+        },
+        {
+          "code": "SN 35.10",
+          "title": "Išorinės jutimo sritys nepastovios ir praeity, ir ateity (Bāhirāniccātītānāgatasuttaṃ, SN 35.10)",
+          "url": "https://suttacentral.net/sn35.10/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -5693,29 +6000,24 @@
             "Nepastovumas (anicca)",
             "Nesavastingumas (anattā)"
           ]
-        }
-      ]
-    },
-    {
-      "id": "tema-nepastovumas-anicca-anicca",
-      "title": "Nepastovumas (anicca) (anicca)",
-      "items": [
+        },
         {
-          "code": "SN 22.9",
-          "title": "Nepastovu praeity, ateity ir dabarty (Kālattayaaniccasuttaṃ, SN 22.9)",
-          "url": "https://suttacentral.net/sn22.9/lt/piyadassi",
+          "code": "AN 4.163",
+          "title": "Sutta apie atgrasumą (Asubhasuttaṃ, AN 4.163)",
+          "url": "https://suttacentral.net/an4.163/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
-            "Nepastovumas (anicca) (anicca)"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tema-nesavastingumas-anattā",
-      "title": "Nesavastingumas (anattā)",
-      "items": [
+            "Praktika",
+            "Atgrasumas (asubha)",
+            "Maisto šlykštumas (āhāre paṭikūlasaññā)",
+            "Mirties kontempliacija (maraṇānussati)",
+            "Nepastovumas (anicca)",
+            "Džhana (jhāna)",
+            "Stiprybės (balā)"
+          ],
+          "collection": "AN"
+        },
         {
           "code": "AN 10.60",
           "title": "Girimānanda (Girimānandasuttaṃ, AN 10.60)",
@@ -5727,6 +6029,22 @@
             "Atida kvėpavimui (ānāpānassati)",
             "Kartumas (ādīnava)",
             "Nepastovumas (anicca)",
+            "Nesavastingumas (anattā)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tema-nesavastingumas-anattā",
+      "title": "Nesavastingumas (anattā)",
+      "items": [
+        {
+          "code": "SN 12.61",
+          "title": "Neapmokytas (Assutavāsuttaṃ, SN 12.61)",
+          "url": "https://suttacentral.net/sn12.61/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
             "Nesavastingumas (anattā)"
           ]
         },
@@ -5761,6 +6079,17 @@
           ]
         },
         {
+          "code": "SN 22.33",
+          "title": "Ne jūsų (Natumhākasuttaṃ, SN 22.33)",
+          "url": "https://suttacentral.net/sn22.33/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Nesavastingumas (anattā)"
+          ],
+          "collection": "SN"
+        },
+        {
           "code": "SN 22.59",
           "title": "Nesavastingumo bruožas (Anattalakkhaṇasuttaṃ, SN 22.59)",
           "url": "https://suttacentral.net/sn22.59/lt/piyadassi",
@@ -5779,16 +6108,6 @@
           "topics": [
             "Nesavastingumas (anattā)",
             "Penki sandai (khandhā)"
-          ]
-        },
-        {
-          "code": "SN 35.12",
-          "title": "Išorinės jutimo sritys nėra savastis nei praeity, nei ateity (Bāhirānattātītānāgatasuttaṃ, SN 35.12)",
-          "url": "https://suttacentral.net/sn35.12/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Nesavastingumas (anattā)"
           ]
         },
         {
@@ -5822,6 +6141,28 @@
           ]
         },
         {
+          "code": "SN 35.12",
+          "title": "Išorinės jutimo sritys nėra savastis nei praeity, nei ateity (Bāhirānattātītānāgatasuttaṃ, SN 35.12)",
+          "url": "https://suttacentral.net/sn35.12/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Nesavastingumas (anattā)"
+          ]
+        },
+        {
+          "code": "SN 35.85",
+          "title": "Pasaulis yra tusčias (Suññatalokasuttaṃ, SN 35.85)",
+          "url": "https://suttacentral.net/sn35.85/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Nesavastingumas (anattā)",
+            "Tuštuma"
+          ],
+          "collection": "SN"
+        },
+        {
           "code": "SN 46.73",
           "title": "Sutta apie savasties nebuvimą (Anattasuttaṃ, SN 46.73)",
           "url": "https://suttacentral.net/sn46.73/lt/piyadassi",
@@ -5832,9 +6173,9 @@
           ]
         },
         {
-          "code": "SN 12.61",
-          "title": "Neapmokytas (Assutavāsuttaṃ, SN 12.61)",
-          "url": "https://suttacentral.net/sn12.61/lt/piyadassi",
+          "code": "AN 3.130",
+          "title": "Antroji sutta su Anuruddha (Uppādāsuttaṃ, AN 3.130)",
+          "url": "https://suttacentral.net/an3.130/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -5854,12 +6195,16 @@
           ]
         },
         {
-          "code": "AN 3.130",
-          "title": "Antroji sutta su Anuruddha (Uppādāsuttaṃ, AN 3.130)",
-          "url": "https://suttacentral.net/an3.130/lt/piyadassi",
+          "code": "AN 10.60",
+          "title": "Girimānanda (Girimānandasuttaṃ, AN 10.60)",
+          "url": "https://suttacentral.net/an10.60/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
+            "Atgrasumas (asubha)",
+            "Atida kvėpavimui (ānāpānassati)",
+            "Kartumas (ādīnava)",
+            "Nepastovumas (anicca)",
             "Nesavastingumas (anattā)"
           ]
         }
@@ -6011,6 +6356,26 @@
       ]
     },
     {
+      "id": "tema-pasaulis",
+      "title": "Pasaulis",
+      "items": [
+        {
+          "code": "AN 3.104",
+          "title": "Pirmoji sutta apie saldybę (Paṭhamaassādasuttaṃ, AN 3.104)",
+          "url": "https://suttacentral.net/an3.104/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Ištrukimas (nissaraṇa)",
+            "Kartumas (ādīnava)",
+            "Saldybė (assāda)",
+            "Pasaulis"
+          ],
+          "collection": "AN"
+        }
+      ]
+    },
+    {
       "id": "tema-pažiūros-diṭṭhi",
       "title": "Pažiūros (diṭṭhi)",
       "items": [
@@ -6112,6 +6477,17 @@
           ]
         },
         {
+          "code": "SN 22.32",
+          "title": "Trapu (Pabhaṅgusuttaṃ, SN 22.32)",
+          "url": "https://suttacentral.net/sn22.32/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Penki sandai (khandhā)"
+          ],
+          "collection": "SN"
+        },
+        {
           "code": "SN 22.79",
           "title": "Esu ėdamas (Khajjanīyasuttaṃ, SN 22.79)",
           "url": "https://suttacentral.net/sn22.79/lt/piyadassi",
@@ -6131,6 +6507,20 @@
           "topics": [
             "Penki sandai (khandhā)"
           ]
+        },
+        {
+          "code": "SN 35.136",
+          "title": "Mėgavimasis materialiomis formomis (Paṭhamarūpārāmasuttaṃ, SN 35.136)",
+          "url": "https://suttacentral.net/sn35.136/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Ištrukimas (nissaraṇa)",
+            "Kartumas (ādīnava)",
+            "Saldybė (assāda)",
+            "Penki sandai (khandhā)"
+          ],
+          "collection": "SN"
         }
       ]
     },
@@ -6138,28 +6528,6 @@
       "id": "tema-praktika",
       "title": "Praktika",
       "items": [
-        {
-          "code": "AN 10.61",
-          "title": "Neišmanymas (Avijjāsuttaṃ, AN 10.61)",
-          "url": "https://suttacentral.net/an10.61/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Praktika",
-            "Teršalai (kilesā)"
-          ]
-        },
-        {
-          "code": "AN 4.170",
-          "title": "Sykiu (Yuganaddhasuttaṃ, AN 4.170)",
-          "url": "https://suttacentral.net/an4.170/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Meditacija",
-            "Praktika"
-          ]
-        },
         {
           "code": "DN 2",
           "title": "Atsiskyrimo vaisiai (Sāmaññaphalasuttaṃ, DN 2)",
@@ -6175,29 +6543,19 @@
           ]
         },
         {
-          "code": "Khp 5",
-          "title": "Palaima (Maṅgalasuttaṃ, Khp 5, Sn 2.4)",
-          "url": "https://suttacentral.net/snp2.4/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Praktika"
-          ]
-        },
-        {
-          "code": "Khp 9",
-          "title": "Geraširdiškumas (Mettasuttaṃ, Sn 1.8, Khp 9)",
-          "url": "https://suttacentral.net/snp1.8/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Praktika"
-          ]
-        },
-        {
           "code": "MN 45",
           "title": "Mažoji sutta apie užsiėmimą Dhammos praktiką (Cūḷadhammasamādānasuttaṃ, MN 45)",
           "url": "https://suttacentral.net/mn45/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika"
+          ]
+        },
+        {
+          "code": "MN 138",
+          "title": "Santrauka ir detali analizė (Uddesavibhaṅgasuttaṃ, MN 138)",
+          "url": "https://suttacentral.net/mn138/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -6223,6 +6581,117 @@
           "topics": [
             "Praktika",
             "Teisingi stengimaisi (sammappadhānā)"
+          ]
+        },
+        {
+          "code": "AN 4.146",
+          "title": "Pirmoji sutta apie laikus (Paṭhamakālasuttaṃ, AN 4.146)",
+          "url": "https://suttacentral.net/an4.146/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika"
+          ]
+        },
+        {
+          "code": "AN 4.147",
+          "title": "Antroji sutta apie laikus (Dutiyakālasuttaṃ, AN 4.147)",
+          "url": "https://suttacentral.net/an4.147/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika"
+          ]
+        },
+        {
+          "code": "AN 4.150",
+          "title": "Šerdys (Sārasuttaṃ, AN 4.150)",
+          "url": "https://suttacentral.net/an4.150/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika"
+          ]
+        },
+        {
+          "code": "AN 4.161",
+          "title": "Trumpas paaiškinimas (Saṁkhittasuttaṃ, AN 4.161)",
+          "url": "https://suttacentral.net/an4.161/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika"
+          ],
+          "collection": "AN"
+        },
+        {
+          "code": "AN 4.162",
+          "title": "Detalus paaiškinimas (Vitthārasuttaṃ, AN 4.162)",
+          "url": "https://suttacentral.net/an4.162/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika"
+          ],
+          "collection": "AN"
+        },
+        {
+          "code": "AN 4.163",
+          "title": "Sutta apie atgrasumą (Asubhasuttaṃ, AN 4.163)",
+          "url": "https://suttacentral.net/an4.163/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika",
+            "Atgrasumas (asubha)",
+            "Maisto šlykštumas (āhāre paṭikūlasaññā)",
+            "Mirties kontempliacija (maraṇānussati)",
+            "Nepastovumas (anicca)",
+            "Džhana (jhāna)",
+            "Stiprybės (balā)"
+          ],
+          "collection": "AN"
+        },
+        {
+          "code": "AN 4.170",
+          "title": "Sykiu (Yuganaddhasuttaṃ, AN 4.170)",
+          "url": "https://suttacentral.net/an4.170/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Meditacija",
+            "Praktika"
+          ]
+        },
+        {
+          "code": "AN 10.61",
+          "title": "Neišmanymas (Avijjāsuttaṃ, AN 10.61)",
+          "url": "https://suttacentral.net/an10.61/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika",
+            "Teršalai (kilesā)"
+          ]
+        },
+        {
+          "code": "Khp 5",
+          "title": "Palaima (Maṅgalasuttaṃ, Khp 5, Sn 2.4)",
+          "url": "https://suttacentral.net/snp2.4/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika"
+          ]
+        },
+        {
+          "code": "Khp 9",
+          "title": "Geraširdiškumas (Mettasuttaṃ, Sn 1.8, Khp 9)",
+          "url": "https://suttacentral.net/snp1.8/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika"
           ]
         },
         {
@@ -6267,36 +6736,6 @@
           ]
         },
         {
-          "code": "AN 4.146",
-          "title": "Pirmoji sutta apie laikus (Paṭhamakālasuttaṃ, AN 4.146)",
-          "url": "https://suttacentral.net/an4.146/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Praktika"
-          ]
-        },
-        {
-          "code": "AN 4.147",
-          "title": "Antroji sutta apie laikus (Dutiyakālasuttaṃ, AN 4.147)",
-          "url": "https://suttacentral.net/an4.147/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Praktika"
-          ]
-        },
-        {
-          "code": "AN 4.150",
-          "title": "Šerdys (Sārasuttaṃ, AN 4.150)",
-          "url": "https://suttacentral.net/an4.150/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Praktika"
-          ]
-        },
-        {
           "code": "Iti 59",
           "title": "Pavaldumas mirčiai (Māradheyyasuttaṃ, Iti 59)",
           "url": "https://suttacentral.net/iti59/lt/piyadassi",
@@ -6325,16 +6764,6 @@
           "topics": [
             "Praktika"
           ]
-        },
-        {
-          "code": "MN 138",
-          "title": "Santrauka ir detali analizė (Uddesavibhaṅgasuttaṃ, MN 138)",
-          "url": "https://suttacentral.net/mn138/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Praktika"
-          ]
         }
       ]
     },
@@ -6342,6 +6771,16 @@
       "id": "tema-pyktis",
       "title": "Pyktis",
       "items": [
+        {
+          "code": "SN 11.5",
+          "title": "Apie pergalę, kurią nulėmė geras pasisakymas (Subhāsitajayasuttaṃ, SN 11.5)",
+          "url": "https://suttacentral.net/sn11.5/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Pyktis"
+          ]
+        },
         {
           "code": "AN 5.161",
           "title": "Pirmoji sutta apie tai, kaip atsikratyti pykčio (Paṭhamaāghātapaṭivinayasuttaṃ, AN 5.161)",
@@ -6370,16 +6809,6 @@
           "source": "SuttaCentral",
           "topics": [
             "Geraširdiškumas (mettā)",
-            "Pyktis"
-          ]
-        },
-        {
-          "code": "SN 11.5",
-          "title": "Apie pergalę, kurią nulėmė geras pasisakymas (Subhāsitajayasuttaṃ, SN 11.5)",
-          "url": "https://suttacentral.net/sn11.5/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
             "Pyktis"
           ]
         },
@@ -6435,6 +6864,34 @@
             "Kartumas (ādīnava)",
             "Saldybė (assāda)"
           ]
+        },
+        {
+          "code": "SN 35.136",
+          "title": "Mėgavimasis materialiomis formomis (Paṭhamarūpārāmasuttaṃ, SN 35.136)",
+          "url": "https://suttacentral.net/sn35.136/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Ištrukimas (nissaraṇa)",
+            "Kartumas (ādīnava)",
+            "Saldybė (assāda)",
+            "Penki sandai (khandhā)"
+          ],
+          "collection": "SN"
+        },
+        {
+          "code": "AN 3.104",
+          "title": "Pirmoji sutta apie saldybę (Paṭhamaassādasuttaṃ, AN 3.104)",
+          "url": "https://suttacentral.net/an3.104/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Ištrukimas (nissaraṇa)",
+            "Kartumas (ādīnava)",
+            "Saldybė (assāda)",
+            "Pasaulis"
+          ],
+          "collection": "AN"
         }
       ]
     },
@@ -6446,6 +6903,86 @@
           "code": "SN 15.1",
           "title": "Žolė ir šakelės (Tiṇakaṭṭhasuttaṃ, SN 15.1)",
           "url": "https://suttacentral.net/sn15.1/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Samsara"
+          ]
+        },
+        {
+          "code": "SN 15.2",
+          "title": "Žemė (Pathavīsuttaṃ, SN 15.2)",
+          "url": "https://suttacentral.net/sn15.2/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Samsara"
+          ]
+        },
+        {
+          "code": "SN 15.3",
+          "title": "Ašaros (Assusuttaṃ, SN 15.3)",
+          "url": "https://suttacentral.net/sn15.3/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Samsara"
+          ]
+        },
+        {
+          "code": "SN 15.4",
+          "title": "Pienas (Khīrasuttaṃ, SN 15.4)",
+          "url": "https://suttacentral.net/sn15.4/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Samsara"
+          ]
+        },
+        {
+          "code": "SN 15.5",
+          "title": "Kalnas (Pabbatasuttaṃ, SN 15.5)",
+          "url": "https://suttacentral.net/sn15.5/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Samsara"
+          ]
+        },
+        {
+          "code": "SN 15.6",
+          "title": "Garstyčių sėklos (Sāsapasuttaṃ, SN 15.6)",
+          "url": "https://suttacentral.net/sn15.6/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Samsara"
+          ]
+        },
+        {
+          "code": "SN 15.7",
+          "title": "Mokiniai (Sāvakasuttaṃ, SN 15.7)",
+          "url": "https://suttacentral.net/sn15.7/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Samsara"
+          ]
+        },
+        {
+          "code": "SN 15.8",
+          "title": "Ganga (Gaṅgāsuttaṃ, SN 15.8)",
+          "url": "https://suttacentral.net/sn15.8/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Samsara"
+          ]
+        },
+        {
+          "code": "SN 15.9",
+          "title": "Lazda (Daṇḍasuttaṃ, SN 15.9)",
+          "url": "https://suttacentral.net/sn15.9/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -6553,89 +7090,9 @@
           ]
         },
         {
-          "code": "SN 15.2",
-          "title": "Žemė (Pathavīsuttaṃ, SN 15.2)",
-          "url": "https://suttacentral.net/sn15.2/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Samsara"
-          ]
-        },
-        {
           "code": "SN 15.20",
           "title": "Vėpulos kalnas (Vepullapabbatasuttasuttaṃ, SN 15.20)",
           "url": "https://suttacentral.net/sn15.20/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Samsara"
-          ]
-        },
-        {
-          "code": "SN 15.3",
-          "title": "Ašaros (Assusuttaṃ, SN 15.3)",
-          "url": "https://suttacentral.net/sn15.3/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Samsara"
-          ]
-        },
-        {
-          "code": "SN 15.4",
-          "title": "Pienas (Khīrasuttaṃ, SN 15.4)",
-          "url": "https://suttacentral.net/sn15.4/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Samsara"
-          ]
-        },
-        {
-          "code": "SN 15.5",
-          "title": "Kalnas (Pabbatasuttaṃ, SN 15.5)",
-          "url": "https://suttacentral.net/sn15.5/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Samsara"
-          ]
-        },
-        {
-          "code": "SN 15.6",
-          "title": "Garstyčių sėklos (Sāsapasuttaṃ, SN 15.6)",
-          "url": "https://suttacentral.net/sn15.6/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Samsara"
-          ]
-        },
-        {
-          "code": "SN 15.7",
-          "title": "Mokiniai (Sāvakasuttaṃ, SN 15.7)",
-          "url": "https://suttacentral.net/sn15.7/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Samsara"
-          ]
-        },
-        {
-          "code": "SN 15.8",
-          "title": "Ganga (Gaṅgāsuttaṃ, SN 15.8)",
-          "url": "https://suttacentral.net/sn15.8/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Samsara"
-          ]
-        },
-        {
-          "code": "SN 15.9",
-          "title": "Lazda (Daṇḍasuttaṃ, SN 15.9)",
-          "url": "https://suttacentral.net/sn15.9/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -6668,6 +7125,23 @@
           "topics": [
             "Stiprybės (balā)"
           ]
+        },
+        {
+          "code": "AN 4.163",
+          "title": "Sutta apie atgrasumą (Asubhasuttaṃ, AN 4.163)",
+          "url": "https://suttacentral.net/an4.163/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika",
+            "Atgrasumas (asubha)",
+            "Maisto šlykštumas (āhāre paṭikūlasaññā)",
+            "Mirties kontempliacija (maraṇānussati)",
+            "Nepastovumas (anicca)",
+            "Džhana (jhāna)",
+            "Stiprybės (balā)"
+          ],
+          "collection": "AN"
         }
       ]
     },
@@ -6837,9 +7311,9 @@
       "title": "Teisingas požiūris",
       "items": [
         {
-          "code": "MN 117",
-          "title": "Didysis keturiasdešimtukas (Mahācattārīsakasuttaṃ, MN 117)",
-          "url": "https://suttacentral.net/mn117/lt/piyadassi",
+          "code": "MN 9",
+          "title": "Apie teisingą požiūrį (Sammādiṭṭhisuttaṃ, MN 9)",
+          "url": "https://suttacentral.net/mn9/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -6847,9 +7321,9 @@
           ]
         },
         {
-          "code": "MN 9",
-          "title": "Apie teisingą požiūrį (Sammādiṭṭhisuttaṃ, MN 9)",
-          "url": "https://suttacentral.net/mn9/lt/piyadassi",
+          "code": "MN 117",
+          "title": "Didysis keturiasdešimtukas (Mahācattārīsakasuttaṃ, MN 117)",
+          "url": "https://suttacentral.net/mn117/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -6900,17 +7374,6 @@
       "id": "tema-teršalai-kilesā",
       "title": "Teršalai (kilesā)",
       "items": [
-        {
-          "code": "AN 10.61",
-          "title": "Neišmanymas (Avijjāsuttaṃ, AN 10.61)",
-          "url": "https://suttacentral.net/an10.61/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
-            "Praktika",
-            "Teršalai (kilesā)"
-          ]
-        },
         {
           "code": "MN 2",
           "title": "Visos ydos (Sabbāsavasuttaṃ, MN 2)",
@@ -6965,6 +7428,17 @@
           ]
         },
         {
+          "code": "AN 10.61",
+          "title": "Neišmanymas (Avijjāsuttaṃ, AN 10.61)",
+          "url": "https://suttacentral.net/an10.61/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Praktika",
+            "Teršalai (kilesā)"
+          ]
+        },
+        {
           "code": "Iti 1",
           "title": "Godumas (Lobhsuttaṃ, Iti 1)",
           "url": "https://suttacentral.net/iti1/lt/piyadassi",
@@ -6972,16 +7446,6 @@
           "source": "SuttaCentral",
           "topics": [
             "Godumas (lobha)",
-            "Teršalai (kilesā)"
-          ]
-        },
-        {
-          "code": "Iti 15",
-          "title": "Troškimo pančiai (Taṇhāsaṁyojanasuttaṃ, Iti 15)",
-          "url": "https://suttacentral.net/iti15/lt/piyadassi",
-          "date": null,
-          "source": "SuttaCentral",
-          "topics": [
             "Teršalai (kilesā)"
           ]
         },
@@ -7032,6 +7496,16 @@
           "code": "Iti 6",
           "title": "Savimana (Mānasuttaṃ, Iti 6)",
           "url": "https://suttacentral.net/iti6/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Teršalai (kilesā)"
+          ]
+        },
+        {
+          "code": "Iti 15",
+          "title": "Troškimo pančiai (Taṇhāsaṁyojanasuttaṃ, Iti 15)",
+          "url": "https://suttacentral.net/iti15/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -7132,6 +7606,44 @@
           "topics": [
             "Teršalai (kilesā)"
           ]
+        }
+      ]
+    },
+    {
+      "id": "tema-tikėjimas",
+      "title": "Tikėjimas",
+      "items": [
+        {
+          "code": "AN 4.34",
+          "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, AN 4.34)",
+          "url": "https://suttacentral.net/an4.34/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Tikėjimas",
+            "Bendruomenė (Saṅgha)",
+            "Buda",
+            "Mokymas (Dhamma)"
+          ],
+          "collection": "AN"
+        }
+      ]
+    },
+    {
+      "id": "tema-tuštuma",
+      "title": "Tuštuma",
+      "items": [
+        {
+          "code": "SN 35.85",
+          "title": "Pasaulis yra tusčias (Suññatalokasuttaṃ, SN 35.85)",
+          "url": "https://suttacentral.net/sn35.85/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Nesavastingumas (anattā)",
+            "Tuštuma"
+          ],
+          "collection": "SN"
         }
       ]
     },
@@ -7881,7 +8393,7 @@
       "date": null,
       "source": "SuttaCentral",
       "topics": [
-        "Nepastovumas (anicca) (anicca)"
+        "Nepastovumas (anicca)"
       ],
       "collection": "SN"
     },
@@ -7994,6 +8506,28 @@
         "Ištrukimas (nissaraṇa)",
         "Kartumas (ādīnava)",
         "Saldybė (assāda)"
+      ],
+      "collection": "SN"
+    },
+    {
+      "code": "SN 22.32",
+      "title": "Trapu (Pabhaṅgusuttaṃ, SN 22.32)",
+      "url": "https://suttacentral.net/sn22.32/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [
+        "Penki sandai (khandhā)"
+      ],
+      "collection": "SN"
+    },
+    {
+      "code": "SN 22.33",
+      "title": "Ne jūsų (Natumhākasuttaṃ, SN 22.33)",
+      "url": "https://suttacentral.net/sn22.33/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [
+        "Nesavastingumas (anattā)"
       ],
       "collection": "SN"
     },
@@ -8219,6 +8753,32 @@
       "source": "SuttaCentral",
       "topics": [
         "Teršalai (kilesā)"
+      ],
+      "collection": "SN"
+    },
+    {
+      "code": "SN 35.85",
+      "title": "Pasaulis yra tusčias (Suññatalokasuttaṃ, SN 35.85)",
+      "url": "https://suttacentral.net/sn35.85/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [
+        "Nesavastingumas (anattā)",
+        "Tuštuma"
+      ],
+      "collection": "SN"
+    },
+    {
+      "code": "SN 35.136",
+      "title": "Mėgavimasis materialiomis formomis (Paṭhamarūpārāmasuttaṃ, SN 35.136)",
+      "url": "https://suttacentral.net/sn35.136/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [
+        "Ištrukimas (nissaraṇa)",
+        "Kartumas (ādīnava)",
+        "Saldybė (assāda)",
+        "Penki sandai (khandhā)"
       ],
       "collection": "SN"
     },
@@ -8838,6 +9398,20 @@
       "collection": "AN"
     },
     {
+      "code": "AN 3.104",
+      "title": "Pirmoji sutta apie saldybę (Paṭhamaassādasuttaṃ, AN 3.104)",
+      "url": "https://suttacentral.net/an3.104/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [
+        "Ištrukimas (nissaraṇa)",
+        "Kartumas (ādīnava)",
+        "Saldybė (assāda)",
+        "Pasaulis"
+      ],
+      "collection": "AN"
+    },
+    {
       "code": "AN 3.130",
       "title": "Antroji sutta su Anuruddha (Uppādāsuttaṃ, AN 3.130)",
       "url": "https://suttacentral.net/an3.130/lt/piyadassi",
@@ -8858,6 +9432,20 @@
         "Dukkha",
         "Nepastovumas (anicca)",
         "Nesavastingumas (anattā)"
+      ],
+      "collection": "AN"
+    },
+    {
+      "code": "AN 4.34",
+      "title": "Aukščiausias pasitikėjimas (Aggappasādasuttaṃ, AN 4.34)",
+      "url": "https://suttacentral.net/an4.34/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [
+        "Tikėjimas",
+        "Bendruomenė (Saṅgha)",
+        "Buda",
+        "Mokymas (Dhamma)"
       ],
       "collection": "AN"
     },
@@ -8989,6 +9577,45 @@
       "source": "SuttaCentral",
       "topics": [
         "Praktika"
+      ],
+      "collection": "AN"
+    },
+    {
+      "code": "AN 4.161",
+      "title": "Trumpas paaiškinimas (Saṁkhittasuttaṃ, AN 4.161)",
+      "url": "https://suttacentral.net/an4.161/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [
+        "Praktika"
+      ],
+      "collection": "AN"
+    },
+    {
+      "code": "AN 4.162",
+      "title": "Detalus paaiškinimas (Vitthārasuttaṃ, AN 4.162)",
+      "url": "https://suttacentral.net/an4.162/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [
+        "Praktika"
+      ],
+      "collection": "AN"
+    },
+    {
+      "code": "AN 4.163",
+      "title": "Sutta apie atgrasumą (Asubhasuttaṃ, AN 4.163)",
+      "url": "https://suttacentral.net/an4.163/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [
+        "Praktika",
+        "Atgrasumas (asubha)",
+        "Maisto šlykštumas (āhāre paṭikūlasaññā)",
+        "Mirties kontempliacija (maraṇānussati)",
+        "Nepastovumas (anicca)",
+        "Džhana (jhāna)",
+        "Stiprybės (balā)"
       ],
       "collection": "AN"
     },
