@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import articlesDataRaw from './data/articles.json';
 import { ArticleView } from './components/ArticleView';
 import { Footer } from './components/Footer';
@@ -121,6 +122,7 @@ export default function App() {
         onNavigate={navigate}
         onOpenMenu={() => setMobileMenuOpen(true)}
       />
+      <Analytics />
     </div>
   );
 }
