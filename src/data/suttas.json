@@ -1,5 +1,5 @@
 {
-  "totalCount": 378,
+  "totalCount": 382,
   "latest": [
     {
       "code": "AN 10.65",
@@ -4244,6 +4244,48 @@
               "collection": "Iti"
             },
             {
+              "code": "Iti 100",
+              "title": "Brahmanas ir Dhammos auka (Brāhmaṇadhammayāgasutta, Iti 100)",
+              "url": "https://suttacentral.net/iti100/lt/piyadassi",
+              "date": null,
+              "source": "SuttaCentral",
+              "topics": [
+                "Dosnumas (dāna)"
+              ],
+              "collection": "Iti"
+            },
+            {
+              "code": "Iti 101",
+              "title": "Lengvai gaunama (Sulabhasutta, Iti 101)",
+              "url": "https://suttacentral.net/iti101/lt/piyadassi",
+              "date": null,
+              "source": "SuttaCentral",
+              "topics": [],
+              "collection": "Iti"
+            },
+            {
+              "code": "Iti 102",
+              "title": "Antplūdžių išsekimas (Āsavakkhayasutta, Iti 102)",
+              "url": "https://suttacentral.net/iti102/lt/piyadassi",
+              "date": null,
+              "source": "SuttaCentral",
+              "topics": [
+                "Tauriosios tiesos"
+              ],
+              "collection": "Iti"
+            },
+            {
+              "code": "Iti 103",
+              "title": "Atsiskyrėliai ar brahmanai (Samaṇabrāhmaṇasutta, Iti 103)",
+              "url": "https://suttacentral.net/iti103/lt/piyadassi",
+              "date": null,
+              "source": "SuttaCentral",
+              "topics": [
+                "Tauriosios tiesos"
+              ],
+              "collection": "Iti"
+            },
+            {
               "code": "Iti 104",
               "title": "Pasižymintys dorove (Sīlasampannasutta, Iti 104)",
               "url": "https://suttacentral.net/iti104/lt/piyadassi",
@@ -5123,6 +5165,17 @@
           "code": "Iti 98",
           "title": "Dovanos (Dānasutta, Iti 98)",
           "url": "https://suttacentral.net/iti98/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Dosnumas (dāna)"
+          ],
+          "collection": "Iti"
+        },
+        {
+          "code": "Iti 100",
+          "title": "Brahmanas ir Dhammos auka (Brāhmaṇadhammayāgasutta, Iti 100)",
+          "url": "https://suttacentral.net/iti100/lt/piyadassi",
           "date": null,
           "source": "SuttaCentral",
           "topics": [
@@ -8675,6 +8728,28 @@
             "Teisingas požiūris"
           ],
           "collection": "SN"
+        },
+        {
+          "code": "Iti 102",
+          "title": "Antplūdžių išsekimas (Āsavakkhayasutta, Iti 102)",
+          "url": "https://suttacentral.net/iti102/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Tauriosios tiesos"
+          ],
+          "collection": "Iti"
+        },
+        {
+          "code": "Iti 103",
+          "title": "Atsiskyrėliai ar brahmanai (Samaṇabrāhmaṇasutta, Iti 103)",
+          "url": "https://suttacentral.net/iti103/lt/piyadassi",
+          "date": null,
+          "source": "SuttaCentral",
+          "topics": [
+            "Tauriosios tiesos"
+          ],
+          "collection": "Iti"
         }
       ]
     },
@@ -13086,6 +13161,48 @@
       "date": null,
       "source": "SuttaCentral",
       "topics": [],
+      "collection": "Iti"
+    },
+    {
+      "code": "Iti 100",
+      "title": "Brahmanas ir Dhammos auka (Brāhmaṇadhammayāgasutta, Iti 100)",
+      "url": "https://suttacentral.net/iti100/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [
+        "Dosnumas (dāna)"
+      ],
+      "collection": "Iti"
+    },
+    {
+      "code": "Iti 101",
+      "title": "Lengvai gaunama (Sulabhasutta, Iti 101)",
+      "url": "https://suttacentral.net/iti101/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [],
+      "collection": "Iti"
+    },
+    {
+      "code": "Iti 102",
+      "title": "Antplūdžių išsekimas (Āsavakkhayasutta, Iti 102)",
+      "url": "https://suttacentral.net/iti102/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [
+        "Tauriosios tiesos"
+      ],
+      "collection": "Iti"
+    },
+    {
+      "code": "Iti 103",
+      "title": "Atsiskyrėliai ar brahmanai (Samaṇabrāhmaṇasutta, Iti 103)",
+      "url": "https://suttacentral.net/iti103/lt/piyadassi",
+      "date": null,
+      "source": "SuttaCentral",
+      "topics": [
+        "Tauriosios tiesos"
+      ],
       "collection": "Iti"
     },
     {
